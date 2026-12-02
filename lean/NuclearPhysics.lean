@@ -43,9 +43,11 @@ that layer is proved here. That layer is the GAP step.
 Physlib holds zero files on nuclear physics, binding
 energy, the semi-empirical mass formula, Weizsaecker,
 Bethe, fission, the drip line, and superheavy nuclei.
-Its nuclear hits in the wider program audit are zero:
-the word nuclear sits in no Physlib file. Mathlib
-holds no nuclear physics. The audit is in the
+No file of the Physlib library holds nuclear physics.
+In the wider checkout the word nuclear sits in
+PhyslibAlpha, in the C*-algebra sense of a nuclear
+C*-algebra, and in one bibliography citation. Neither
+is nuclear physics. Mathlib holds no nuclear physics. The audit is in the
 expansion run workspace, file evidence/audit-y2.txt.
 
 The OpenRSI problem classes this library records: the
